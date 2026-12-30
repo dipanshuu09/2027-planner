@@ -1,4 +1,4 @@
-# 2027 Planner — Period & Cycle Care
+# 2027 Planner — 
 
 An installable, offline-ready 2027 planner with calendar date crossing, monthly goals, finances, health tracking, a tactile Visionboard, and a Period & Cycle Care tracker (Dawn, Day, Dusk, Night, and Spider themes).
 
