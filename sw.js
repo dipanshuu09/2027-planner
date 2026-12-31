@@ -1,5 +1,5 @@
-const CACHE_NAME = 'planner2027-pwa-v1';
-const APP_SHELL = [
+const CACHE_NAME = 'planner2027-pwa-v2';
+const APP_SHELL = ['./cloud-sync.js',
   './',
   './index.html',
   './manifest.json',
@@ -29,7 +29,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  const isAppEntry = req.mode === 'navigate' || url.pathname.endsWith('/') ||
+  const isAppEntry = req.mode === 'navigate' || url.pathname.endsWith('/cloud-sync.js') ||
     url.pathname.endsWith('/index.html') || url.pathname.endsWith('/manifest.json');
 
   if (isAppEntry) {
