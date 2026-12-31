@@ -197,7 +197,7 @@ document.getElementById("p27SyncToggle").addEventListener("click", () => {
   elPanel.classList.toggle("open");
 });
 
-const isConfigured = firebaseConfig.apiKey && !firebaseConfig.apiKey.startsWith("AIzaSyAumvSdHVCqTQIEjdxW2YnMnaVSn5qpamk");
+const isConfigured = firebaseConfig.apiKey && !firebaseConfig.apiKey.startsWith("PASTE_");
 if (!isConfigured) {
   setStatus("err", "Setup needed", "Paste your firebaseConfig in cloud-sync.js (Step 6).");
 } else {
